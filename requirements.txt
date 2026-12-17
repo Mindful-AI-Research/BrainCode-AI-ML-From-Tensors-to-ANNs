@@ -1,6 +1,6 @@
 
 # Framework Web Applicatio
-Django==6.1.2
+Django==6.1.4
 
 
 
