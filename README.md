@@ -95,7 +95,7 @@
 
 <br>
 
-#
+<p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 <br>
 <!-- ========= END Institucional INFO ========= -->
@@ -111,7 +111,7 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 
 <br><br>
@@ -136,10 +136,10 @@
 >
 > A deep learning system for handwritten character recognition using PyTorch and Streamlit.
 
+
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
-
+<p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 <br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
@@ -157,7 +157,7 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 
 <br><br>
