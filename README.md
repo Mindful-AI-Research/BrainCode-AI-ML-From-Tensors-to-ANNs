@@ -1,4 +1,15 @@
 
+
+<!--START  🇬🇧English LANGUAGE BUTTON  -->
+##### \[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇬🇧 English](README.md)**\]   
+<!--END 🇬🇧English LANGUAGE BUTTON  --  -->
+
+<br><br><br><br>
+
+
+<!-- ========= END LANGUAGE BUTTON ========= -->
+
+
 <br>
 
 #  <p align="center"> 🧠  [Brain]() Made of Code, [Created]() with [Heart]() ❤︎
@@ -14,6 +25,8 @@
   <img src="https://github.com/user-attachments/assets/20470843-6f04-4e20-81d5-7aa918ca9a2b" width="450"/>
 </p>
 
+
+<br><br>
 
 
 ##### <p align="center"> [What is Gradient Descent ?](https://github.com/Mindful-AI-Assistants/BrainCode-AI-ML-From-Tensors-to-ANNs/blob/c9ff2cd59134d1f4cd56c39548dcdcfb80f534b0/%20What%20is%20Gradient%20Descent%3F.md)
@@ -31,15 +44,16 @@
 <br><br>
 
 
-
 #
+
+<br><br>
 
 <!--Confidentiality statement -->
 
 <br><br>
 
 
-> [!IMPORTANT]
+> [!WARNING]
 >
 > ⚠️ Heads Up 
 >
@@ -53,9 +67,12 @@
 >
 >
 
+
+<br><br>
+
 #  
 
-<br><br><br>
+<br><br>
 
 <!-- End -->
 
