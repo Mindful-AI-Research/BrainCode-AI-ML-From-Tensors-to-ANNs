@@ -95,7 +95,7 @@
 
 <br>
 
-#
+<p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 <br>
 <!-- ========= END Institucional INFO ========= -->
@@ -114,27 +114,39 @@
 
 <p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
+
 <br><br>
 <!-- ========= END NOTE ========= -->
 
 
 >  [!TIP]
+>
+>  ### This repository is part of the flagship ecosystem:
+>
+> ## 🧠 AI & Machine Learning — Main Hub
+>
+> Explore the complete collection of projects, notebooks, research materials, analyses, and interactive applications available in the central repository:
+>
+> 🔗 **[AI & Machine Learning — Hub](https://github.com/Mindful-AI-Research/1-AI_Machine-Learning_Hub)**
+>
+>  #
 >  
 > ### 🦾🤖🪽 Related Project in this Series:
 >
+> 
+> 🔗 **[AI/ML Project 1 · Computer Vision · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Research/2-project-ai-ml-emnist-vision-intelligence)**
 >
-> **AI/ML Project 2 · Computer Vision · Helipoint Detector**
->
-> Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
->
-> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
->
+> A deep learning system for handwritten character recognition using PyTorch and Streamlit.
 >
 > #
 >
-> 🔗 **[AI/ML Project 1 · Computer Vision · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Assistants/2-project-ai-ml-emnist-vision-intelligence)**
+> > **AI/ML Project 2 · Computer Vision · Helipoint Detector**
 >
-> A deep learning system for handwritten character recognition using PyTorch and Streamlit.
+> Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
+>
+> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector)
+
+
 
 
 <br><br>
