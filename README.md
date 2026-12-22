@@ -305,7 +305,7 @@ y =
 - Contextual information processing
 - Input-output mapping
 
-<br>
+<br><br><br>
 
 ## [Application Areas]()
 
@@ -317,7 +317,7 @@ y =
 - Content-addressable memory
 - Control systems
 
-  <br>
+  <br><br><br>
 
 ## [Learning Process]()
 
@@ -326,7 +326,7 @@ ANNs operate in two main phases:
 1. **Training Phase:** The network learns by adjusting its free parameters (weights) to perform a specific function.
 2. **Application Phase:** The trained network is used for its intended purpose (e.g., pattern or image classification).
 
-<br>
+<br><br><br>
 
 ## [The learning process involves:]()
 
@@ -362,9 +362,11 @@ $$
 E(n) = \frac{1}{2} e_k^2(n)
 $$
 
-<br><br>
+<br>
   
 #
+
+<br>
 
 ### [Weights are updated as:]()
 
@@ -378,6 +380,11 @@ $$
 <br><br>
   
 
+#
+
+<br><br>
+
+
 
 # [The Perceptron]()
 
@@ -385,7 +392,7 @@ The perceptron, proposed by Rosenblatt (1958), is the simplest type of ANN. It u
 
 - The bias allows the threshold value in the activation function to be set, and is updated like any other weight.
 
-<br>
+<br><br><br>
 
 ## [Nonlinearities and Activation Functions]()
 
@@ -395,7 +402,10 @@ The perceptron, proposed by Rosenblatt (1958), is the simplest type of ANN. It u
 
 - MLPs use sigmoid functions in hidden layers and linear functions in the output layer.
 
-<br>
+
+
+<br><br>
+
 
 ## [MLP (MultiLayer Perceptron)]()
 
@@ -405,7 +415,11 @@ The perceptron, proposed by Rosenblatt (1958), is the simplest type of ANN. It u
 
 - The error for hidden layers is estimated by the effect they cause on the output error (backpropagation).
 
-<br>
+
+
+<br><br><br>
+
+
 
 ## [Two-Layer Perceptron Architecture]()
 
@@ -449,11 +463,14 @@ A two-layer perceptron (MLP with one hidden layer and one output layer) can appr
   a = \sum_{i=1}^{p} w_i X_i
   $$
 
-<br><br>
+
+<br><
   
   
 #
 
+
+<br>
 
 - [**Output:**]()
 
@@ -480,9 +497,11 @@ $$
   e_k(n) = d_k(n) - y_k(n)$
   $$ 
 
-<br><br>
+<br>
   
 #
+
+<br>
 
 - [**Cost Function (Mean Squared Error):**]()
 
@@ -493,9 +512,11 @@ $$
 E(n) = \frac{1}{2} e_k^2(n
 $$
 
-<br><br>
+<br>
   
 #  
+
+<br>
   
 - [**Weight Update (Gradient Descent):**]()
 
@@ -526,10 +547,11 @@ $$
 \delta^{(2)}(t) = (d(t) - y(t)) \cdot f'^{(2)}(u)
 $$
  
-<br><br>
+<br>
   
 #
 
+<br>
 
 - [**Backpropagation for Hidden Layer:**]()
 
@@ -573,24 +595,34 @@ $$
 
 - $\Large \( X_0 = 1 \)$
 
-<br>
+- 
+<br><br>
 
 - $\Large \( X_1 = 0.43 \)$
 
-<br>
+<br><br>
 
 - $\Large \( X_2 = 0.78 \)$
 
+
 <br>
+
+
+#
+
+<br>
+
 
 
 ### - [And example weights]():
 
-<br>
+<br><br>
+
 
 - $\Large \( w^{(1)}_{00} = 0.45 \)$
 
-<br>
+<br><br>
+
 
 - $\Large \( w^{(1)}_{01} = 0.89 \)$
   
@@ -603,33 +635,50 @@ $$
 
 ## [Compute the activations and outputs for each layer using an activation function (e.g.,** `tanh`**)]():
 
-<br>
 
 - ### [**Compute pre-activation (input to each hidden neuron)**]():
 
-<br>
+<br><br>
 
 $$
 u_j^{(1)} = \sum_i X_i \cdot w_{ji}^{(1)}
 $$
 
-<br>
+<br><br>
 
 - **Compute activation (output from each hidden neuron):**
 
+<br><br>
+
   $y^{(1)}_j = \tanh(u^{(1)}_j)$
 
-- Compute output layer pre-activation:  
+<br><br>
+
+
+- Compute output layer pre-activation:
+
+
   $u^{(2)} = \sum_j y^{(1)}_j w^{(2)}_j$
+
+ <br><br>
   
-- Output of network:  
+- Output of network:
+
   $y^{(2)} = \tanh(u^{(2)})$
 
-- Calculate error:  
-  $e = d - y^{(2)}$  
-  $E = \frac{1}{2} e^2$
+
+<br><br>
+  
+
+- Calculate error:
+  
+  $e = d - y^{(2)}$
 
 <br>
+
+  $E = \frac{1}{2} e^2$
+
+<br><br>
 
 ### [2](). Backward Phase (Backpropagation)
 
@@ -647,44 +696,68 @@ $$
 
 - Hidden layer delta:
 
+<br><br>
+
  ```latex
   $\delta^{(1)}_j(t) = \left( \sum_k \delta^{(2)}_k w^{(2)}_{kj} \right) \cdot f'^{(1)}(u_j)$
 ```
 
-<br>
+<br><br>
+
 
 ## Example: Training a Two-Layer Perceptron
 
 [1](). **Initialize all weights randomly.**
 [2](). **Present an input vector $X$.**
 [3.]() **Compute outputs for the first (hidden) layer:**
+
+<br><br>
    
 $u_j^{(1)} = \sum_i X_i w_{ji}^{(1)}$
+
+<br>
 
 $y_j^{(1)} = \tanh(u_j^{(1)})$
 
 
+
+<br><br>
    
 [4](). **Compute output for the second (output) layer:**
 
    $u^{(2)} = \sum_j y^{(1)}_j \cdot w^{(2)}_j$
 
+   <br>
+
    $y^{(2)} = \tanh(u^{(2)})$
+
+
+<br><br>
 
 
 [5](). **Calculate error:**
 
    $e = d - y^{(2)}$
 
+   <br>
+
    $E = \frac{1}{2} e^2$
+
+
+<br><br>
 
 
 [6](). **Backward phase:**
 
    - Compute $\delta^{(2)}$ and update output weights.
-   - Compute $\delta^{(1)}$ for each hidden neuron and update hidden weights.
 
   <br>
+  
+   - Compute $\delta^{(1)}$ for each hidden neuron and update hidden weights.
+
+
+<br><br>
+
 
 ## [Why Two Layers and 3–5 Neurons per Layer?]()
 
