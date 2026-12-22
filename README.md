@@ -4,9 +4,7 @@
 ##### \[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇬🇧 English](README.md)**\]   
 <!--END 🇬🇧English LANGUAGE BUTTON  --  -->
 
-<br><br><br><br>
-
-
+<br><br><br><br><br><br>
 <!-- ========= END LANGUAGE BUTTON ========= -->
 
 
@@ -15,7 +13,7 @@
 #  <p align="center"> 🧠  [Brain]() Made of Code, [Created]() with [Heart]() ❤︎
 ### <p align="center"> [From Regression to Neural Nets](): Learning with Gradient Descent & Beyond 
 
-<br><br>
+<br><br><br>
 
 
 
@@ -26,12 +24,12 @@
 </p>
 
 
-<br><br>
+<br><br><br>
 
 
 ##### <p align="center"> [What is Gradient Descent ?](https://github.com/Mindful-AI-Assistants/BrainCode-AI-ML-From-Tensors-to-ANNs/blob/c9ff2cd59134d1f4cd56c39548dcdcfb80f534b0/%20What%20is%20Gradient%20Descent%3F.md)
 
-<br><br>
+<br><br><br>
 
 
 
