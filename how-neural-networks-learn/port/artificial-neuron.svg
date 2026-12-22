@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xml:lang="pt-BR" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" height="300" role="img" viewBox="0 0 720 300" width="720">
+  <title id="title">Neurônio artificial: entradas, processamento e saída</title>
+  <desc id="desc">Três sinais de entrada ponderados convergem em um neurônio artificial, onde são somados a um viés e passam por uma função de ativação para produzir uma saída.</desc>
+  <defs>
+    <linearGradient id="neuronGlow" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+
+  <rect fill="#0b1220" height="298" rx="18" stroke="#26364b" width="718" x="1" y="1"/>
+  <g fill="#dbeafe" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+    <text x="38" y="38">ENTRADAS</text>
+    <text x="286" y="38">PROCESSAMENTO</text>
+    <text x="590" y="38">SAÍDA</text>
+  </g>
+  <g fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <text x="38" y="268">Sinais de entrada</text>
+    <text x="300" y="268">Soma ponderada + viés</text>
+    <text x="592" y="268">Previsão</text>
+  </g>
+
+  <g fill="none" stroke="#41617e" stroke-linecap="round" stroke-width="3">
+    <path d="M85 92 C170 92 190 118 286 145"/>
+    <path d="M85 150 C170 150 205 150 286 150"/>
+    <path d="M85 208 C170 208 190 182 286 155"/>
+    <path d="M414 150 C500 150 520 150 620 150"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="85" cy="92" r="7"/>
+    <circle cx="85" cy="150" r="7"/>
+    <circle cx="85" cy="208" r="7"/>
+  </g>
+  <g fill="#7dd3fc" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <text x="111" y="78">x₁ · w₁</text>
+    <text x="111" y="139">x₂ · w₂</text>
+    <text x="111" y="229">x₃ · w₃</text>
+    <text x="466" y="135">ativação</text>
+  </g>
+
+  <circle cx="350" cy="150" fill="#10283b" r="64" stroke="url(#neuronGlow)" stroke-width="4"/>
+  <circle cx="350" cy="150" fill="#123b50" r="42"/>
+  <g fill="#e0f2fe" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text font-size="20" font-weight="700" x="350" y="145">Σ</text>
+    <text font-size="11" x="350" y="166">+ viés</text>
+  </g>
+
+  <g fill="none" stroke="#2dd4bf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <path d="M620 150 l-12 -8 m12 8 l-12 8"/>
+  </g>
+</svg>
