@@ -111,6 +111,7 @@
 
 <br><br>
 
+
 <p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 
@@ -147,14 +148,13 @@
 
 
 
+
 <br><br>
 
 <p align="center"> <img src="assets/divider.svg" alt="" width="940"></p>
 
 <br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
-
-
 
 
 > [!IMPORTANT]
@@ -932,6 +932,10 @@ Adapts the learning rate for each parameter, useful to accelerate training and a
 
 <br><br>
 
+
+<p align="center"> <img src="assets/divider.svg" alt="" width="1200"></p>
+
+<br><br>
 
 
 
