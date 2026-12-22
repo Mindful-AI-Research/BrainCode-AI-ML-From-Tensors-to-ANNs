@@ -123,14 +123,12 @@
 >
 >  ### This repository is part of the flagship ecosystem:
 >
-> ## 🧠 AI & Machine Learning — Main Hub
->
-> Explore the complete collection of projects, notebooks, research materials, analyses, and interactive applications available in the central repository:
->
-> 🔗 **[AI & Machine Learning — Hub](https://github.com/Mindful-AI-Research/1-AI_Machine-Learning_Hub)**
+> ## 🧠 [AI & Machine Learning — Main Hub](https://github.com/Mindful-AI-Research/1-AI_Machine-Learning_Hub)
 >
 >  #
->  
+> 
+> Explore the complete collection of projects, notebooks, research materials, analyses, and interactive applications available in the central repository:
+>
 > ### 🦾🤖🪽 Related Project in this Series:
 >
 > 
@@ -140,11 +138,11 @@
 >
 > #
 >
-> > **AI/ML Project 2 · Computer Vision · Helipoint Detector**
+> 🔗 **[AI/ML Project 2 · Computer Vision · Helipoint Detector**](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector)**
 >
-> Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
+> A geospatial intelligence system focused on satellite-based helipad detection:
 >
-> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector)
+
 
 
 
