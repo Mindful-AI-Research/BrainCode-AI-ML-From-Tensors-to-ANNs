@@ -10,7 +10,7 @@
 
 <br>
 
-#  <p align="center"> 🧠  [Brain]() Made of Code, [Created]() with [Heart]() ❤︎
+#  <p align="center"> 🧠  1.1 -[Brain]() Made of Code, [Created]() with [Heart]() ❤︎
 ### <p align="center"> [From Regression to Neural Nets](): Learning with Gradient Descent & Beyond 
 
 <br><br><br>
@@ -33,51 +33,137 @@
 
 
 
-<!--Sponsor tBAdge -->
+<!-- ========= Start REPO TITLE ========= -->
+# <p align="center">1 - [AI / ML]() · [Neural Networks]() · [Hub]() 🦾👁️🪽 </p> 
 
-#### <p align="center"> [![Sponsor Mindful AI Assistants](https://img.shields.io/badge/Sponsor-%C2%B7%C2%B7%C2%B7%20Mindful%20AI%20Assistants%20%C2%B7%C2%B7%C2%B7-brightgreen?logo=GitHub)](https://github.com/sponsors/Mindful-AI-Assistants)
+### <p align="center">A structured journey through **Neural Networks**, from foundational concepts to advanced architectures, combining theory, hands-on experimentation, model development, and real-world AI applications.</p>
 
+ <br> <br>
 
+#### <p align="center"> PUC-SP • 5th and  6th  Semester • 2026 </p> <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
 
 <br><br>
+<!-- ========= END REPO TITLE ========= -->
 
+<!-- ========= START BADGES ========= -->
+<p align="center">
+  <img src="https://img.shields.io/badge/MLP-Neural%20Networks-1ABC9C" />
+  <img src="https://img.shields.io/badge/CNN-Computer%20Vision-16A085" />
+  <img src="https://img.shields.io/badge/RNN-Sequential%20Data-48C9B0" />
+  <img src="https://img.shields.io/badge/GAN-Generative%20Models-20B2AA" />
+  <img src="https://img.shields.io/badge/RL-Reinforcement%20Learning-76D7C4" />
+</p>
+
+<br><br>
+<!-- ========= END START BADGES ========= -->
+
+<!-- ========= Start Teaser ========= -->
+###### <p align="center"> ✨ **Training models to predict the next token... while humans question the previous one .** ✨
+###### <p align="center"> ***Turning papers into projects, confusion into intuition, and GPUs into room heaters since forever***
+#### <p align="center"> ⚡️
+
+<br>
 
 #
 
+<br>
+<!-- ========= END Teaser ========= -->
+
+
+<!-- ========= START SPONSOR BADGE ========= -->
+#### <p align="center">[![Sponsor ॐ ⋆ ⋆ ⋆ ⋆ Mindful AI ⋆ ⋆ ⋆ ⋆ 𖤐](https://img.shields.io/badge/Sponsor-%E0%A5%90%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20Mindful%20AI%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20%F0%96%A4%90-brightgreen?logo=github)](https://github.com/sponsors/Mindful-AI-Research)
+
 <br><br>
+<!-- ========= END SPONSOR BADGE ========= -->
 
-<!--Confidentiality statement -->
+<!-- =========  START PUC HEADER GIF ========= -->
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/791a69e2-d09a-429f-9257-f6667fff5c04 ">
+ </p>
 
 <br><br>
+<!-- =========  END PUC HEADER GIF ========= -->
+
+<!-- ======================================= Start nstitucional INFOR ===========================================  -->
+[**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
+[**School:**]() FACEI — Computer Science Department  <br>
+[**Course:**]() BSc in Human-Centered AI & Data Science • 5th and  6th Semester • 2026 <br>
+[**Subject:**](): AI / ML  - Neural Networks  <br>
+**Professor:**  [✨ Rooney Ribeiro Albuquerque Coelho](https://www.linkedin.com/in/rooney-coelho-320857182/)  <br>
+**Author:** [Fabiana ⚡️ Campnari]() 
+
+<br>
+
+#
+
+<br>
+<!-- ========= END Institucional INFO ========= -->
 
 
+<!-- ========= START NOTE ========= -->
 > [!WARNING]
 >
-> ⚠️ Heads Up 
+> ⚠️ Projects may be publicly shared when permitted.  
+> The focus is on applied, hands-on learning with real datasets in AI governance and security contexts.  
+> All sensitive content remains protected in private repositories when required.
 >
-> * Projects and deliverables may be made [publicly available]() whenever possible.
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+
+<br><br>
+<!-- ========= END NOTE ========= -->
+
+
+>  [!TIP]
+>  
+> ### 🦾🤖🪽 Related Project in this Series:
 >
-> * The course prioritizes [**hands-on practice**]() with real data in consulting scenarios.
 >
-> *  All activities comply with the [**academic and ethical guidelines of PUC-SP**]().
+> **AI/ML Project 2 · Computer Vision · Helipoint Detector**
 >
-> * [**Confidential information**]() from this repository remains private in [private repositories]().
+> Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
+>
+> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
 >
 >
+> #
+>
+> 🔗 **[AI/ML Project 1 · Computer Vision · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Assistants/2-project-ai-ml-emnist-vision-intelligence)**
+>
+> A deep learning system for handwritten character recognition using PyTorch and Streamlit.
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+
+<br><br>
+<!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
+
+
+
+
+> [!IMPORTANT]
+> ### 🧠 Quick Glance: How AI Learns
+>
+> Signals come in, get weighted, combined and transformed into an output. Training adjusts the weights so predictions improve.
+>
+> 🔗 [**How Neural Networks Learn: From Brain Cells to Artificial Neurons**](how-neural-networks-learn/eng/how-neural-networks-learn.md)
 
 
 <br><br>
 
-#  
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
 
 <br><br>
+<!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
 
-<!-- End -->
 
 
-This project provides a **comprehensive and hands-on guide to Machine Learning and Artificial Neural Networks (ANNs)**, combining **theory, Python code, and visualizations**.
-
-<BR>
 
 
 [It starts from the ground up]():
