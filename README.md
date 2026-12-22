@@ -272,7 +272,7 @@ $$
 <br><br>
 
 ```latex
-\a = w_1 X_1 + w_2 X_2 + \cdots + w_p X_p\
+$\a = w_1 X_1 + w_2 X_2 + \cdots + w_p X_p\
 ```
 
 <br><br>
@@ -351,16 +351,18 @@ Learning is governed by a set of pre-established rules (learning algorithm) and 
 
 The output of neuron $k$ at iteration $n$ is $y_k(n)$, and the desired response is $d_k(n)$. The error signal is:
 
-<br>
+<br><br>
 
 $$
 \Huge
 e_k(n) = d_k(n) - y_k(n)
 $$
 
-<br><br>
+<br>
   
 #
+
+<br>
 
 ### [The goal is to minimize the cost function (performance index):]()
 
